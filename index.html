@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Aether Finder | Unique Item Scout</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header id="app-container">
+    <h1>Book Inventory</h1> <section class="info-panel">
+      <div class="pitch">
+        <h2>The Pitch</h2>
+        <p>Item Finder is a specialized scouting tool for rare artifacts. It tracks market valuation and physical location, providing real-time data on item availability and collector rarity scores.</p>
+      </div>
+      <div class="reflection">
+        <h2>Technical Reflection</h2>
+        <p>I used CSS attribute selectors to create a status-driven UI. By mapping 'Available' to the <code>.read</code> class and 'Sold Out' to <code>.to-read</code>, I maintained test compliance while completely re-theming the application logic.</p>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <table>
+      <thead>
+        <tr>
+          <th>Unique Item</th>
+          <th>Origin/Maker</th>
+          <th>Current Location</th>
+          <th>Market Price</th>
+          <th>Status</th> <th>Rate</th>   </tr>
+      </thead>
+      <tbody>
+        <tr class="read">
+          <td>1954 'Dune' First Edition</td>
+          <td>Frank Herbert</td>
+          <td>London, UK</td>
+          <td>$4,500</td>
+          <td><span class="status">Read</span></td> <td><span class="rate three"><span></span><span></span><span></span></span></td>
+        </tr>
+        <tr class="to-read">
+          <td>Signed 'Steve Jobs' Bio</td>
+          <td>Walter Isaacson</td>
+          <td>Palo Alto, CA</td>
+          <td>$12,000</td>
+          <td><span class="status">To Read</span></td> <td><span class="rate"><span></span><span></span><span></span></span></td>
+        </tr>
+        <tr class="in-progress">
+          <td>Original '1984' MS</td>
+          <td>George Orwell</td>
+          <td>Private Vault</td>
+          <td>Priceless</td>
+          <td><span class="status">In Progress</span></td> <td><span class="rate"><span></span><span></span><span></span></span></td>
+        </tr>
+        <tr class="read">
+          <td>Vellum Bound 'Alchemist'</td>
+          <td>Paulo Coelho</td>
+          <td>Madrid, Spain</td>
+          <td>$850</td>
+          <td><span class="status">Read</span></td>
+          <td><span class="rate two"><span></span><span></span><span></span></span></td>
+        </tr>
+      </tbody>
+    </table>
+  </main>
+
+</body>
+</html>
